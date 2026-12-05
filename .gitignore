@@ -4,3 +4,9 @@
 .vscode/launch.json
 .vscode/ipch
 build/
+
+# 构建产物与本机配置
+managed_components/
+sdkconfig
+sdkconfig.old
+.DS_Store

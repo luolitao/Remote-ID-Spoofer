@@ -1,18 +1,8 @@
 {
-  "idf.currentSetup": "C:\\Users\\luolitao\\esp\\v6.0\\esp-idf",
-  "idf.portWin": "COM21",
-  "idf.openOcdConfigs": [
-    "board/esp32s3-builtin.cfg"
-  ],
-  "idf.customExtraVars": {
-    "IDF_TARGET": "esp32s3"
-  },
-  "clangd.path": "C:\\Users\\luolitao\\.espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
-  "clangd.arguments": [
-    "--background-index",
-    "--query-driver=**",
-    "--compile-commands-dir=c:\\MyProjects\\ESP\\Remote-ID-Spoofer-main\\build"
-  ],
-  "idf.flashType": "UART",
-  "idf.monitorPort": "COM21"
+    "idf.currentSetup": "/Users/luolitao/.espressif/v6.0.1/esp-idf",
+    "idf.port": "/dev/tty.usbmodem211401",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.flashType": "UART"
 }
